@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover world-class skiing across Europe, North America, and Asia.">
+  <title>Peaklines — Ski Three Continents</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Peaklines</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="europe.html">Europe</a></li>
+          <li><a href="north-america.html">N. America</a></li>
+          <li><a href="asia.html">Asia</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="assets/images/hero.jpg" alt="Panoramic view of snow-covered mountain peaks and alpine ridges" class="hero__photo" width="1920" height="1080">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <img src="assets/mountains.svg" alt="" class="hero__mountains" width="1200" height="200">
+      <div class="container hero__content">
+        <p class="hero__eyebrow">World ski guide</p>
+        <h1 id="hero-title" class="hero__title">Ski Three Continents</h1>
+        <p class="hero__subtitle">One passion. Alps to Rockies to Japan.</p>
+      </div>
+    </section>
+
+    <section class="section" id="explore" aria-labelledby="explore-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="explore-title" class="section__title">Explore by region</h2>
+          <p class="section__lead">From village-linked pistes in the Alps to deep powder in Hokkaido — pick a continent and start dreaming.</p>
+        </header>
+
+        <div class="continent-grid">
+          <a href="europe.html" class="continent-card">
+            <div class="continent-card__visual">
+              <img src="assets/images/europe.jpg" alt="Panoramic snow-covered peaks of the European Alps" width="900" height="675" loading="lazy">
+            </div>
+            <div class="continent-card__body">
+              <h3 class="continent-card__title">Europe</h3>
+              <p class="continent-card__regions">Alps · Pyrenees · Dolomites</p>
+              <span class="continent-card__cta">Explore →</span>
+            </div>
+          </a>
+
+          <a href="north-america.html" class="continent-card">
+            <div class="continent-card__visual">
+              <img src="assets/images/north-america.jpg" alt="Rocky Mountain ridgelines and snowy basins" width="900" height="675" loading="lazy">
+            </div>
+            <div class="continent-card__body">
+              <h3 class="continent-card__title">North America</h3>
+              <p class="continent-card__regions">Rockies · East Coast · Coast ranges</p>
+              <span class="continent-card__cta">Explore →</span>
+            </div>
+          </a>
+
+          <a href="asia.html" class="continent-card">
+            <div class="continent-card__visual">
+              <img src="assets/images/asia.jpg" alt="Snow-laden mountain forest and ridges in Japan" width="900" height="675" loading="lazy">
+            </div>
+            <div class="continent-card__body">
+              <h3 class="continent-card__title">Asia</h3>
+              <p class="continent-card__regions">Hokkaido · Japanese Alps · Himalaya</p>
+              <span class="continent-card__cta">Explore →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="mailto:hello@peaklines.example">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 Peaklines. Mock prototype for illustration.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

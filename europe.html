@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ski Europe — Alps, Pyrenees, and classic alpine villages from Zermatt to Cortina.">
+  <title>Europe — Peaklines</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-region="europe">
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Peaklines</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="europe.html" class="is-active" aria-current="page">Europe</a></li>
+          <li><a href="north-america.html">N. America</a></li>
+          <li><a href="asia.html">Asia</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-banner">
+      <img src="assets/images/europe.jpg" alt="Panoramic snow-covered peaks of the European Alps" class="page-banner__img" width="1920" height="720">
+      <div class="page-banner__overlay" aria-hidden="true"></div>
+      <div class="container page-banner__content">
+        <a href="index.html#explore" class="page-hero__back">← Back to all regions</a>
+        <h1>Europe</h1>
+        <p class="page-hero__tagline">Classic alpine culture · village skiing · long seasons</p>
+      </div>
+    </div>
+
+    <div class="container continent-layout">
+      <section aria-labelledby="resorts-title">
+        <h2 id="resorts-title">Featured resorts</h2>
+        <div class="resort-grid">
+          <article class="resort-card">
+            <div class="resort-card__image">
+              <img src="assets/images/zermatt.jpg" alt="Snow-covered alpine peaks above the Zermatt valley" width="800" height="500" loading="lazy">
+            </div>
+            <div class="resort-card__body">
+              <p class="resort-card__meta">🇨🇭 Switzerland</p>
+              <h3 class="resort-card__name">Zermatt</h3>
+              <p>Car-free village beneath the Matterhorn with year-round glacier skiing and extensive linked terrain.</p>
+              <div class="tag-list">
+                <span class="tag tag--expert">Expert</span>
+                <span class="tag tag--scenic">Scenic</span>
+              </div>
+            </div>
+          </article>
+          <article class="resort-card">
+            <div class="resort-card__image">
+              <img src="assets/images/chamonix.jpg" alt="Mont Blanc massif and glaciated alpine ridges near Chamonix" width="800" height="500" loading="lazy">
+            </div>
+            <div class="resort-card__body">
+              <p class="resort-card__meta">🇫🇷 France</p>
+              <h3 class="resort-card__name">Chamonix</h3>
+              <p>Legendary off-piste and steep couloirs at the birthplace of alpinism — not for beginners.</p>
+              <div class="tag-list">
+                <span class="tag tag--expert">Expert</span>
+                <span class="tag tag--powder">Powder</span>
+              </div>
+            </div>
+          </article>
+          <article class="resort-card">
+            <div class="resort-card__image">
+              <img src="assets/images/st-anton.jpg" alt="Aerial view of ski slopes and peaks in the Arlberg, Austria" width="800" height="500" loading="lazy">
+            </div>
+            <div class="resort-card__body">
+              <p class="resort-card__meta">🇦🇹 Austria</p>
+              <h3 class="resort-card__name">St. Anton</h3>
+              <p>Arlberg powder, lively après-ski, and one of the world's largest interconnected ski circuits.</p>
+              <div class="tag-list">
+                <span class="tag tag--powder">Powder</span>
+                <span class="tag tag--nightlife">Nightlife</span>
+              </div>
+            </div>
+          </article>
+          <article class="resort-card">
+            <div class="resort-card__image">
+              <img src="assets/images/cortina.jpg" alt="Dolomite limestone peaks rising above Cortina d'Ampezzo" width="800" height="500" loading="lazy">
+            </div>
+            <div class="resort-card__body">
+              <p class="resort-card__meta">🇮🇹 Italy</p>
+              <h3 class="resort-card__name">Cortina d'Ampezzo</h3>
+              <p>Dolomite limestone spires, sunny southern exposure, and relaxed Italian mountain dining.</p>
+              <div class="tag-list">
+                <span class="tag tag--family">Family</span>
+                <span class="tag tag--scenic">Scenic</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="facts-panel" aria-labelledby="facts-title">
+        <h2 id="facts-title">Quick facts</h2>
+        <dl class="facts-list">
+          <div>
+            <dt>Peak season</dt>
+            <dd>December – March</dd>
+          </div>
+          <div>
+            <dt>Average base depth</dt>
+            <dd>120 – 250 cm</dd>
+          </div>
+          <div>
+            <dt>Known for</dt>
+            <dd>Off-piste, village culture, high-altitude glaciers</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="why-section container" aria-labelledby="why-title">
+      <h2 id="why-title">Why ski here</h2>
+      <p>European skiing is woven into centuries of mountain life — cog railways to summits, fondue at midday, and pistes that link entire valleys without removing your boots. The Alps remain the benchmark for variety: groomed cruisers, leg-burning moguls, and guided off-piste routes above timberline huts.</p>
+      <p>From the French Paradiski to Italy's Sella Ronda, pass systems reward explorers who chase sun aspect and snow quality across borders. Even late season can deliver corn snow on south faces while north bowls hold cold powder.</p>
+    </section>
+
+    <section class="cross-section container" aria-labelledby="more-title">
+      <h2 id="more-title">Explore other regions</h2>
+      <div class="cross-links">
+        <a href="north-america.html" class="cross-link cross-link--visual">
+          <img src="assets/images/north-america.jpg" alt="" class="cross-link__img" width="400" height="160" loading="lazy">
+          <span class="cross-link__label">Next region</span>
+          <p class="cross-link__title">North America →</p>
+        </a>
+        <a href="asia.html" class="cross-link cross-link--visual">
+          <img src="assets/images/asia.jpg" alt="" class="cross-link__img" width="400" height="160" loading="lazy">
+          <span class="cross-link__label">Also explore</span>
+          <p class="cross-link__title">Asia →</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="mailto:hello@peaklines.example">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 Peaklines. Mock prototype for illustration.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
